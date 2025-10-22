@@ -1,0 +1,407 @@
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: linear-gradient(to right, #ff758c, #ff7eb3);
+}
+
+.section {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Gate section styles */
+#gate-section h1 {
+    color: #ff5e8f;
+    margin-bottom: 20px;
+}
+
+#gate-section p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+#secret-answer {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+#secret-answer:focus {
+    border-color: #ff5e8f;
+    outline: none;
+}
+
+#unlock-btn {
+    background-color: #ff5e8f;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#unlock-btn:hover {
+    background-color: #ff4081;
+}
+
+/* Content section styles */
+.confession-content {
+    margin-bottom: 30px;
+}
+
+.confession-content h1 {
+    color: #ff5e8f;
+    margin-bottom: 20px;
+}
+
+.confession-content p {
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.response-buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+#accept-btn, #reject-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+#accept-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#accept-btn:hover {
+    background-color: #45a049;
+}
+
+#reject-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+#reject-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Response section styles */
+#response-section {
+    padding: 40px;
+}
+
+/* Animation for wrong answer */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-10px); }
+    20%, 40%, 60%, 80% { transform: translateX(10px); }
+}
+
+.shake {
+    animation: shake 0.5s;
+}
+/* ===== Beautiful Theme Enhancements ===== */
+
+/* Design tokens */
+:root {
+  --bg1: #ff758c;
+  --bg2: #ff7eb3;
+  --brand: #ff5e8f;
+  --brand-dark: #ff4081;
+  --text: #2b2b2b;
+  --muted: #666;
+  --success: #4CAF50;
+  --success-dark: #2e7d32;
+  --danger: #f44336;
+  --danger-dark: #d32f2f;
+  --glass: rgba(255, 255, 255, 0.75);
+  --border: rgba(255, 255, 255, 0.45);
+}
+
+/* Upgrade base body with a soft animated gradient and better typography */
+body {
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Wrapper and brand header */
+.wrapper {
+  width: 100%;
+  max-width: 960px;
+  position: relative;
+}
+
+.brand {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 18px;
+  animation: fadeInDown 600ms ease both;
+}
+
+.brand .logo {
+  font-size: 32px;
+  line-height: 1;
+  display: inline-block;
+  transform: translateY(2px);
+}
+
+.brand .brand-title {
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  margin-top: 6px;
+}
+
+.brand .subtitle {
+  font-weight: 300;
+  opacity: 0.9;
+}
+
+/* Glassmorphism card style for sections */
+.section {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.15),
+    inset 0 0 0 1px rgba(255,255,255,0.35);
+  padding: 28px;
+  width: 100%;
+  margin: 12px auto;
+  animation: fadeInUp 600ms ease both;
+}
+
+/* Headings inside sections */
+.section h2 {
+  color: var(--brand);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Info text */
+.note {
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+
+/* Input and button group */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid rgba(0,0,0,0.08);
+  font-size: 16px;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(255, 94, 143, 0.15);
+}
+
+/* Button styles */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 12px 18px;
+  transition: transform 200ms ease, box-shadow 200ms ease, opacity 200ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Semantic button palette */
+.primary {
+  background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+  color: #fff;
+}
+
+.success {
+  background: linear-gradient(135deg, var(--success), #66BB6A);
+  color: #fff;
+}
+
+.danger {
+  background: linear-gradient(135deg, var(--danger), var(--danger-dark));
+  color: #fff;
+}
+
+/* Keep compatibility with IDs used in app.js */
+#accept-btn, #reject-btn {
+  min-width: 140px;
+}
+
+/* Hint text */
+.hint {
+  display: inline-block;
+  margin-top: 4px;
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+/* Confession copy */
+.confession-content {
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.confession-content p {
+  color: #333;
+  line-height: 1.7;
+  margin: 8px 0;
+}
+
+/* Response buttons group */
+.response-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  color: #fff;
+  margin-top: 16px;
+  opacity: 0.9;
+}
+
+/* Floating hearts background */
+.hearts {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hearts .heart {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 14px;
+  height: 14px;
+  background: radial-gradient(circle at 30% 30%, #fff 0%, #ffe1eb 40%, #ff9abb 70%, #ff5e8f 100%);
+  transform: rotate(45deg);
+  border-radius: 4px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+  animation: floatUp var(--d) linear infinite, drift 4s ease-in-out infinite alternate;
+  opacity: 0.65;
+}
+
+/* Make heart shape with before/after dots */
+.hearts .heart::before,
+.hearts .heart::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: inherit;
+  border-radius: 50%;
+}
+
+.hearts .heart::before { left: -7px; top: 0; }
+.hearts .heart::after { left: 0; top: -7px; }
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translate3d(0, 12px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translate3d(0, -10px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes floatUp {
+  0%   { transform: translateY(0) rotate(45deg); }
+  100% { transform: translateY(-120vh) rotate(45deg); }
+}
+
+@keyframes drift {
+  from { transform: translateX(-6px) rotate(45deg); }
+  to   { transform: translateX(6px) rotate(45deg); }
+}
+
+/* Preserve the shake animation for wrong answer feedback */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-10px); }
+  20%, 40%, 60%, 80% { transform: translateX(10px); }
+}
+
+.shake {
+  animation: shake 0.5s;
+}
+
+/* Hidden utility (kept from base) */
+.hidden {
+  display: none !important;
+}
+
+/* Responsiveness */
+@media (max-width: 640px) {
+  .section { padding: 22px; }
+  .response-buttons { flex-direction: column; }
+  #accept-btn, #reject-btn { width: 100%; }
+}

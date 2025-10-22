@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thư Tỏ Tình Đặc Biệt</title>
+
+  <!-- Beautiful font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#ff5e8f">
+</head>
+<body>
+  <!-- Floating hearts background -->
+  <div class="hearts">
+    <span class="heart" style="--x:5%; --y:80%; --d:12s;"></span>
+    <span class="heart" style="--x:15%; --y:30%; --d:16s;"></span>
+    <span class="heart" style="--x:25%; --y:65%; --d:18s;"></span>
+    <span class="heart" style="--x:35%; --y:20%; --d:14s;"></span>
+    <span class="heart" style="--x:45%; --y:75%; --d:17s;"></span>
+    <span class="heart" style="--x:55%; --y:40%; --d:15s;"></span>
+    <span class="heart" style="--x:65%; --y:85%; --d:19s;"></span>
+    <span class="heart" style="--x:75%; --y:25%; --d:13s;"></span>
+    <span class="heart" style="--x:85%; --y:70%; --d:20s;"></span>
+    <span class="heart" style="--x:92%; --y:35%; --d:18s;"></span>
+  </div>
+
+  <main class="wrapper">
+    <header class="brand">
+      <div class="logo">❤️</div>
+      <h1 class="brand-title">Thư Tỏ Tình Đặc Biệt</h1>
+      <p class="subtitle">Một bức thư nhỏ gửi đến người mà mình thương.</p>
+    </header>
+
+    <!-- Gate Section -->
+    <section id="gate-section" class="section">
+      <h2>✨ Cánh Cổng Bí Mật</h2>
+      <p class="note">Hãy nhập câu trả lời để mở khóa thế giới yêu thương.</p>
+
+      <div class="input-group">
+        <input type="text" id="secret-answer" placeholder="Nhập câu trả lời bí mật...">
+        <button id="unlock-btn" class="primary">Vào</button>
+      </div>
+
+      <small class="hint">Gợi ý: Là thứ dễ thương mà mình nhắc đến nhiều.</small>
+    </section>
+
+    <!-- Content Section -->
+    <section id="content-section" class="section hidden">
+      <div class="confession-content">
+        <h2>💌 Gửi Người Tôi Thương</h2>
+        <p>
+          Từ khoảnh khắc đầu tiên, em đã khiến trái tim anh lỡ nhịp.
+          Mỗi tin nhắn, mỗi lần gặp, đều làm anh thấy thế giới dịu dàng hơn.
+        </p>
+        <p>
+          Nếu trái tim em đồng ý, anh sẽ trân trọng, quan tâm và đi cùng em
+          qua những ngày nắng và cả những cơn mưa.
+        </p>
+      </div>
+
+      <div class="response-buttons">
+        <button id="accept-btn" class="success">Đồng Ý</button>
+        <button id="reject-btn" class="danger">Từ Chối</button>
+      </div>
+    </section>
+
+    <!-- Response Section -->
+    <section id="response-section" class="section hidden">
+      <!-- Nội dung phản hồi sẽ được app.js ghi vào -->
+    </section>
+
+    <!-- Optional background music (có thể thêm link nhạc yêu thích) -->
+    <audio id="background-music" loop>
+      <source src="" type="audio/mpeg">
+    </audio>
+
+    <footer class="footer">
+      <span>Made with ❤️ just for you</span>
+    </footer>
+  </main>
+
+  <!-- App logic -->
+  <script src="app.js"></script>
+</body>
+</html>
